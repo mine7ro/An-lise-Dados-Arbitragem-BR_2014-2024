@@ -90,7 +90,7 @@ Os dados foram obtidos na plataforma **[Transfermarkt](https://www.transfermarkt
 📅 Período analisado: 2014–2024
 ⚽ Tema: Arbitragem no Campeonato Brasileiro
 📧 renanpessoal2023@gmail.com
-🔗 LinkedIn
+🔗 [LinkedIn](https://www.linkedin.com/in/renan-queiroz123/)
 
 ⭐ Se este projeto te ajudou ou interessou, deixe uma estrela no repositório!
 
