@@ -1,0 +1,7 @@
+Tecnologias Utilizadas:
+Jupyter
+Python
+Pandas
+Numpy
+Matplotlib
+Seaborn
